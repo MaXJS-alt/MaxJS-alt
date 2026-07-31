@@ -9,7 +9,7 @@ I am a 15-year-old self-taught developer from Malaysia. I first started learning
 -Language: Java,Python
 
 ## Connect With Me
--I am always looking for code reviews and tips from senior developers<br>
+-I am always looking for code reviews and tips from senior developers
 
 
 # 💻 Tech Stack:
