@@ -1,5 +1,5 @@
 ## About Me:
-## Hi there 👋,I'm Max
+## Hi there,I'm Max
 I am a 15-year-old self-taught from Malaysia. I first started learning programming through school,but I like building tools independently.  I am currently learning Java and Python.
 
 ## About Me
